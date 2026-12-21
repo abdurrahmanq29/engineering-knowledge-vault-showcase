@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+Knowledge Base/
+_Meta/Extractions/
